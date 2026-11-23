@@ -89,3 +89,7 @@ lazy val demo = project
     scalacOptions := commonScalacOptions,
     publish / skip := true
   )
+
+// No `Option.get`, in library code or tests: it throws on `None`. Handle the
+// `None`, or in a test fail with what was missing (`getOrElse(fail(...))`).
+ThisBuild / wartremoverErrors := Seq(Wart.OptionPartial)
