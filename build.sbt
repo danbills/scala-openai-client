@@ -25,7 +25,7 @@ inThisBuild(
   List(
     organization := "io.github.danbills",
     homepage     := Some(uri("https://github.com/danbills/scala-openai-client")),
-    licenses     := List("MIT" -> uri("https://opensource.org/licenses/MIT")),
+    licenses     := List("Apache-2.0" -> uri("https://www.apache.org/licenses/LICENSE-2.0")),
     developers := List(
       Developer(
         id = "danbills",
